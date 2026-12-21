@@ -17,13 +17,6 @@ I built mini-kv-db to explore the core internals of modern storage engines—com
 Show Code
 Download diagram SVG
 
-🛠️ Tech Stack
-
-(Update these to match your exact implementation)
-• Language: Go / Rust / C++ / Python
-• Concurrency: Read-Write Mutexes (RWMutex) / Event Loop
-• Networking: Raw TCP Sockets (net / tokio)
-• Storage Format: Append-only binary/CRC32-checksummed WAL & point-in-time snapshots
 
 🚀 Getting Started
 
@@ -31,7 +24,7 @@ Download diagram SVG
 1. Clone the Repository
 
 bash
-git clone https://github.com/your-username/mini-kv-db.git
+git clone https://github.com/TdDebugger/mini-kv-db.git
 cd mini-kv-db
 Use code with caution.
 
